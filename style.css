@@ -4,6 +4,10 @@
     font-style: normal;
     font-size: large;
 }
+
 body {
-background-color: rgb(4, 0, 255);
+    min-height: 200vh;
+    background: url(img/capcom_logo_with_characters_by_myeditionjustin1994_dhudlr4-fullview.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
 }
